@@ -87,14 +87,15 @@
 </div>
     <main id="MainContent" class="main" role="main" tabindex="-1">
       <div id="shopify-section-main" class="shopify-section section-main-product"><section class="product page-width" data-product data-section="main">
-  <div class="product__media"><div class="tile tile--black tile--design tile--product" aria-hidden="true">
-    <img src="assets/design-min1_stacked.jpg" alt="" width="720" height="720" loading="eager" class="tile__design">
+  <div class="product__media"><div class="tile tile--black tile--design tile--product" data-design-tile aria-hidden="true">
+    <img src="assets/design-min1_stacked.jpg" alt="" width="640" height="640" loading="eager" class="tile__design tile__design--black">
+    <img src="assets/design-min1_stacked-white.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--white" hidden>
   </div><p class="product__mock-note">Product photos coming soon.</p></div>
 
   <div class="product__info">
     <p class="eyebrow">T-Shirt</p>
     <h1 class="display product__title">Members Only Stacked Tee</h1>
-    <p class="product__price" data-price>$35.00</p>
+    <p class="product__price" data-price>$49.99</p>
     <p class="product__tax">Taxes and shipping calculated at checkout.</p><form method="post" action="/cart/add" class="product-form" id="ProductForm" data-product-form><input type="hidden" name="id" value="1001" data-variant-id><fieldset class="picker" data-option-index="0">
             <legend class="picker__label">
               Size: <span data-selected-label>S</span>
@@ -118,6 +119,8 @@
             </legend>
             <div class="picker__values"><input type="radio" class="picker__input" id="main-1-0" name="Color" value="Black" checked>
                 <label class="picker__pill picker__pill--color" for="main-1-0"><span class="swatch swatch--black" aria-hidden="true"></span>Black
+                </label><input type="radio" class="picker__input" id="main-1-1" name="Color" value="White">
+                <label class="picker__pill picker__pill--color" for="main-1-1"><span class="swatch swatch--white" aria-hidden="true"></span>White
                 </label></div>
           </fieldset><div class="qty">
         <label class="picker__label" for="Quantity-main">Quantity</label>
@@ -136,7 +139,7 @@
     </details>
 
     <script type="application/json" data-product-json>
-      {"id":1,"handle":"members-only-stacked-tee","title":"Members Only Stacked Tee","type":"T-Shirt","url":"product-members-only-stacked-tee.html","description":"<p>NO BOSS CLUB. stacked big and loud, with a thin rule and MEMBERS ONLY underneath.</p><p>The simplest way to say it.</p>","vendor":"No Boss Club","available":true,"options":["Size","Color"],"variants":[{"id":1001,"title":"S / Black","options":["S","Black"],"option1":"S","option2":"Black","price":3500,"available":true},{"id":1002,"title":"M / Black","options":["M","Black"],"option1":"M","option2":"Black","price":3500,"available":true},{"id":1003,"title":"L / Black","options":["L","Black"],"option1":"L","option2":"Black","price":3500,"available":true},{"id":1004,"title":"XL / Black","options":["XL","Black"],"option1":"XL","option2":"Black","price":3500,"available":true},{"id":1005,"title":"2XL / Black","options":["2XL","Black"],"option1":"2XL","option2":"Black","price":3500,"available":true},{"id":1006,"title":"3XL / Black","options":["3XL","Black"],"option1":"3XL","option2":"Black","price":3800,"available":true}],"price":3500,"price_min":3500,"price_max":3800,"has_only_default_variant":false,"media":[],"featured_image":null,"price_varies":true,"selected_or_first_available_variant":{"id":1001,"title":"S / Black","options":["S","Black"],"option1":"S","option2":"Black","price":3500,"available":true},"options_with_values":[{"name":"Size","values":["S","M","L","XL","2XL","3XL"],"selected_value":"S","position":1},{"name":"Color","values":["Black"],"selected_value":"Black","position":2}]}
+      {"id":1,"handle":"members-only-stacked-tee","title":"Members Only Stacked Tee","type":"T-Shirt","url":"product-members-only-stacked-tee.html","description":"<p>NO BOSS CLUB. stacked big and loud, with a thin rule and MEMBERS ONLY underneath.</p><p>The simplest way to say it.</p>","vendor":"No Boss Club","available":true,"options":["Size","Color"],"variants":[{"id":1001,"title":"S / Black","options":["S","Black"],"option1":"S","option2":"Black","price":4999,"available":true},{"id":1002,"title":"M / Black","options":["M","Black"],"option1":"M","option2":"Black","price":4999,"available":true},{"id":1003,"title":"L / Black","options":["L","Black"],"option1":"L","option2":"Black","price":4999,"available":true},{"id":1004,"title":"XL / Black","options":["XL","Black"],"option1":"XL","option2":"Black","price":4999,"available":true},{"id":1005,"title":"2XL / Black","options":["2XL","Black"],"option1":"2XL","option2":"Black","price":4999,"available":true},{"id":1006,"title":"3XL / Black","options":["3XL","Black"],"option1":"3XL","option2":"Black","price":4999,"available":true},{"id":1007,"title":"S / White","options":["S","White"],"option1":"S","option2":"White","price":4999,"available":true},{"id":1008,"title":"M / White","options":["M","White"],"option1":"M","option2":"White","price":4999,"available":true},{"id":1009,"title":"L / White","options":["L","White"],"option1":"L","option2":"White","price":4999,"available":true},{"id":1010,"title":"XL / White","options":["XL","White"],"option1":"XL","option2":"White","price":4999,"available":true},{"id":1011,"title":"2XL / White","options":["2XL","White"],"option1":"2XL","option2":"White","price":4999,"available":true},{"id":1012,"title":"3XL / White","options":["3XL","White"],"option1":"3XL","option2":"White","price":4999,"available":true}],"price":4999,"price_min":4999,"price_max":4999,"has_only_default_variant":false,"media":[],"featured_image":null,"price_varies":false,"selected_or_first_available_variant":{"id":1001,"title":"S / Black","options":["S","Black"],"option1":"S","option2":"Black","price":4999,"available":true},"options_with_values":[{"name":"Size","values":["S","M","L","XL","2XL","3XL"],"selected_value":"S","position":1},{"name":"Color","values":["Black","White"],"selected_value":"Black","position":2}]}
     </script>
   </div>
 </section>
@@ -147,39 +150,43 @@
     <h2 class="display section__title">More from the club</h2>
     <a class="link-arrow" href="collection.html">View all</a>
   </div><ul class="grid"><li class="grid__item reveal"><a class="card" href="product-members-only-stacked-tee.html">
-  <div class="card__media"><div class="tile tile--black tile--design " aria-hidden="true">
-    <img src="assets/design-min1_stacked.jpg" alt="" width="720" height="720" loading="lazy" class="tile__design">
+  <div class="card__media"><div class="tile tile--black tile--design " data-design-tile aria-hidden="true">
+    <img src="assets/design-min1_stacked.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--black">
+    <img src="assets/design-min1_stacked-white.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--white" hidden>
   </div></div>
   <div class="card__info">
     <h3 class="card__title">Members Only Stacked Tee</h3>
-    <p class="card__price">From $35.00</p>
+    <p class="card__price">$49.99</p>
   </div>
 </a>
 </li><li class="grid__item reveal"><a class="card" href="product-varsity-briefcase-tee.html">
-  <div class="card__media"><div class="tile tile--black tile--design " aria-hidden="true">
-    <img src="assets/design-min2_arched_briefcase.jpg" alt="" width="720" height="720" loading="lazy" class="tile__design">
+  <div class="card__media"><div class="tile tile--black tile--design " data-design-tile aria-hidden="true">
+    <img src="assets/design-min2_arched_briefcase.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--black">
+    <img src="assets/design-min2_arched_briefcase-white.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--white" hidden>
   </div></div>
   <div class="card__info">
     <h3 class="card__title">Varsity Briefcase Tee</h3>
-    <p class="card__price">From $35.00</p>
+    <p class="card__price">$49.99</p>
   </div>
 </a>
 </li><li class="grid__item reveal"><a class="card" href="product-big-no-boss-tee.html">
-  <div class="card__media"><div class="tile tile--black tile--design " aria-hidden="true">
-    <img src="assets/design-min3_club_tag.jpg" alt="" width="720" height="720" loading="lazy" class="tile__design">
+  <div class="card__media"><div class="tile tile--black tile--design " data-design-tile aria-hidden="true">
+    <img src="assets/design-min3_club_tag.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--black">
+    <img src="assets/design-min3_club_tag-white.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--white" hidden>
   </div></div>
   <div class="card__info">
     <h3 class="card__title">Big No Boss Tee</h3>
-    <p class="card__price">From $35.00</p>
+    <p class="card__price">$49.99</p>
   </div>
 </a>
 </li><li class="grid__item reveal"><a class="card" href="product-left-chest-01-tee.html">
-  <div class="card__media"><div class="tile tile--black tile--design " aria-hidden="true">
-    <img src="assets/design-d4_left_chest.jpg" alt="" width="720" height="720" loading="lazy" class="tile__design">
+  <div class="card__media"><div class="tile tile--black tile--design " data-design-tile aria-hidden="true">
+    <img src="assets/design-d4_left_chest.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--black">
+    <img src="assets/design-d4_left_chest-white.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--white" hidden>
   </div></div>
   <div class="card__info">
     <h3 class="card__title">Left Chest 01 Tee</h3>
-    <p class="card__price">From $35.00</p>
+    <p class="card__price">$49.99</p>
   </div>
 </a>
 </li></ul></section>

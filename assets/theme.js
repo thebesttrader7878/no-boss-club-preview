@@ -63,6 +63,7 @@
     var addBtn = form.querySelector('[data-add]');
     var addLabel = form.querySelector('[data-add-label]');
     var tile = root.querySelector('[data-tile]');
+    var designTile = root.querySelector('[data-design-tile]');
     var fieldsets = form.querySelectorAll('[data-option-index]');
     var labels = window.NBC_STRINGS || {};
     var money = function (cents) {
@@ -114,6 +115,14 @@
         color = color.toLowerCase();
         tile.classList.remove('tile--white', 'tile--black', 'tile--grey');
         tile.classList.add(color.indexOf('black') > -1 ? 'tile--black' : (color.indexOf('grey') > -1 || color.indexOf('gray') > -1) ? 'tile--grey' : 'tile--white');
+      }
+      if (designTile) {
+        var ci = product.options.indexOf('Color');
+        var isWhite = ci > -1 && (opts[ci] || '').toLowerCase().indexOf('white') > -1;
+        designTile.classList.toggle('tile--white', isWhite);
+        designTile.classList.toggle('tile--black', !isWhite);
+        designTile.querySelector('.tile__design--black').hidden = isWhite;
+        designTile.querySelector('.tile__design--white').hidden = !isWhite;
       }
       if (window.history && window.history.replaceState) {
         var url = new URL(window.location.href);

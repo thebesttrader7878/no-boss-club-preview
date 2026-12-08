@@ -113,6 +113,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .tile__kind{margin-top:10px;font-family:var(--font-varsity);font-size:10px;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
 .tile--design{padding:0}
 .tile__design{width:100%;height:100%;object-fit:contain}
+.tile__design[hidden]{display:none}
 .tile--design.tile--product{position:relative}
 .cart__thumb .tile--design{position:relative;height:100%}
 .tile--mini{position:relative;width:72px;height:90px;padding:4px}
