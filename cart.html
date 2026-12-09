@@ -49,7 +49,7 @@
   <link rel="stylesheet" href="assets/preview.css"></head>
   <body class="template-cart"><div class="preview-banner" role="note"><strong>Preview only, not the live store.</strong> Nothing here can be bought.</div>
     <a class="skip-link" href="#MainContent">Skip to content</a>
-    <div id="shopify-section-announcement" class="shopify-section section-announcement"><div class="announcement"><p>Made to order. No boss approved.</p></div>
+    <div id="shopify-section-announcement" class="shopify-section section-announcement"><div class="announcement"><p>Every tee includes members group access</p></div>
 </div><div id="shopify-section-header" class="shopify-section section-header"><header class="header" data-header>
   <div class="header__inner page-width">
     <details class="drawer" data-drawer>
@@ -89,12 +89,9 @@
       <div id="shopify-section-main" class="shopify-section section-main-cart"><section class="section page-width page-width--narrow cart">
   <h1 class="display page-title">Your cart</h1><form action="cart.html" method="post" class="cart__form" novalidate>
       <ul class="cart__items"><li class="cart__item">
-            <a class="cart__thumb" href="product-varsity-briefcase-tee.html"><div class="tile tile--black tile--design " data-design-tile aria-hidden="true">
-    <img src="assets/design-min2_arched_briefcase.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--black">
-    <img src="assets/design-min2_arched_briefcase-white.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--white" hidden>
-  </div></a>
+            <a class="cart__thumb" href="product-varsity-briefcase-tee.html"><img class="cart__img" src="assets/mock-min2_arched_briefcase-black.jpg" alt="" width="144" height="180" loading="lazy"></a>
             <div class="cart__meta">
-              <a class="cart__title" href="product-varsity-briefcase-tee.html">Varsity Briefcase Tee</a><p class="cart__variant">M / Black</p><p class="cart__price">$49.99</p>
+              <a class="cart__title" href="product-varsity-briefcase-tee.html">Varsity Briefcase Tee</a><p class="cart__variant">Black / M</p><p class="cart__price">$49.99</p>
               <div class="cart__row">
                 <label class="visually-hidden" for="Qty-1">Quantity</label>
                 <input id="Qty-1" class="qty__input qty__input--sm" type="number" name="updates[]" value="1" min="0" inputmode="numeric">
@@ -102,10 +99,7 @@
               </div>
             </div>
           </li><li class="cart__item">
-            <a class="cart__thumb" href="product-country-club-tee.html"><div class="tile tile--black tile--design " data-design-tile aria-hidden="true">
-    <img src="assets/design-d9_country_club.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--black">
-    <img src="assets/design-d9_country_club-white.jpg" alt="" width="640" height="640" loading="lazy" class="tile__design tile__design--white" hidden>
-  </div></a>
+            <a class="cart__thumb" href="product-country-club-tee.html"><img class="cart__img" src="assets/mock-d9_country_club-black.jpg" alt="" width="144" height="180" loading="lazy"></a>
             <div class="cart__meta">
               <a class="cart__title" href="product-country-club-tee.html">Country Club Tee</a><p class="cart__variant">L / Black</p><p class="cart__price">$49.99</p>
               <div class="cart__row">
@@ -114,20 +108,71 @@
                 <a class="cart__remove" href="#">Remove</a>
               </div>
             </div>
-          </li></ul>
-
-      <div class="cart__note">
-        <label for="CartNote">Order note</label>
-        <textarea id="CartNote" name="note" rows="2"></textarea>
-      </div>
-
-      <div class="cart__footer">
+          </li></ul><div class="perk perk--cart">
+          <span class="perk__icon"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="currentColor"><path d="M21.4 3.6 2.9 10.8c-1.3.5-1.2 1.3-.2 1.6l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.6ZM8.9 13.4l9.4-5.9c.4-.3.8-.1.5.2l-7.9 7.2-.3 3.3-1.7-4.8Z"/></svg></span>
+          <div>
+            <p class="perk__heading">Members group access included</p><p class="perk__note">Your invite details come with your order.</p></div>
+        </div><div class="cart__footer">
         <p class="cart__subtotal"><span>Subtotal</span> <strong>$99.98</strong></p>
         <p class="cart__tax">Taxes and shipping calculated at checkout.</p>
-        <button type="submit" name="update" class="btn btn--ghost btn--block">Update cart</button>
         <button type="submit" name="checkout" class="btn btn--primary btn--block btn--big">Check out</button>
+        <p class="pdp__secure pdp__secure--center"><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4.5" y="10.5" width="15" height="10" rx="1.5"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg><span>Secure checkout. Taxes and shipping calculated at checkout.</span></p>
+        <button type="submit" name="update" class="btn btn--ghost btn--block">Update cart</button>
       </div>
-    </form></section>
+
+      <details class="cart__note">
+        <summary>Order note</summary>
+        <label class="visually-hidden" for="CartNote">Order note</label>
+        <textarea id="CartNote" name="note" rows="2"></textarea>
+      </details>
+    </form><div class="upsell">
+          <h2 class="display upsell__title">Add another tee</h2>
+          <ul class="grid grid--two"><li class="grid__item"><div class="card">
+  <a class="card__link" href="product-members-only-stacked-tee.html">
+    <div class="card__media">
+      <img src="assets/mock-min1_stacked-black.jpg" alt="Members Only Stacked Tee" width="900" height="1125" loading="lazy" class="card__img">
+  <img src="assets/mock-min1_stacked-white.jpg" alt="" width="900" height="1125" loading="lazy" class="card__img card__img--alt"></div>
+    <div class="card__info">
+      <h3 class="card__title">Members Only Stacked Tee</h3>
+      <p class="card__price">$49.99</p><ul class="card__swatches" aria-label="Color"><li class="swatch swatch--black" title="Black"></li><li class="swatch swatch--white" title="White"></li></ul></div>
+  </a>
+  <a class="card__cta" href="product-members-only-stacked-tee.html">Choose size</a>
+</div>
+</li><li class="grid__item"><div class="card">
+  <a class="card__link" href="product-big-no-boss-tee.html">
+    <div class="card__media">
+      <img src="assets/mock-min3_club_tag-black.jpg" alt="Big No Boss Tee" width="900" height="1125" loading="lazy" class="card__img">
+  <img src="assets/mock-min3_club_tag-white.jpg" alt="" width="900" height="1125" loading="lazy" class="card__img card__img--alt"></div>
+    <div class="card__info">
+      <h3 class="card__title">Big No Boss Tee</h3>
+      <p class="card__price">$49.99</p><ul class="card__swatches" aria-label="Color"><li class="swatch swatch--black" title="Black"></li><li class="swatch swatch--white" title="White"></li></ul></div>
+  </a>
+  <a class="card__cta" href="product-big-no-boss-tee.html">Choose size</a>
+</div>
+</li><li class="grid__item"><div class="card">
+  <a class="card__link" href="product-left-chest-01-tee.html">
+    <div class="card__media">
+      <img src="assets/mock-d4_left_chest-black.jpg" alt="Left Chest 01 Tee" width="900" height="1125" loading="lazy" class="card__img">
+  <img src="assets/mock-d4_left_chest-white.jpg" alt="" width="900" height="1125" loading="lazy" class="card__img card__img--alt"></div>
+    <div class="card__info">
+      <h3 class="card__title">Left Chest 01 Tee</h3>
+      <p class="card__price">$49.99</p><ul class="card__swatches" aria-label="Color"><li class="swatch swatch--black" title="Black"></li><li class="swatch swatch--white" title="White"></li></ul></div>
+  </a>
+  <a class="card__cta" href="product-left-chest-01-tee.html">Choose size</a>
+</div>
+</li><li class="grid__item"><div class="card">
+  <a class="card__link" href="product-the-definition-tee.html">
+    <div class="card__media">
+      <img src="assets/mock-d5_definition-black.jpg" alt="The Definition Tee" width="900" height="1125" loading="lazy" class="card__img">
+  <img src="assets/mock-d5_definition-white.jpg" alt="" width="900" height="1125" loading="lazy" class="card__img card__img--alt"></div>
+    <div class="card__info">
+      <h3 class="card__title">The Definition Tee</h3>
+      <p class="card__price">$49.99</p><ul class="card__swatches" aria-label="Color"><li class="swatch swatch--black" title="Black"></li><li class="swatch swatch--white" title="White"></li></ul></div>
+  </a>
+  <a class="card__cta" href="product-the-definition-tee.html">Choose size</a>
+</div>
+</li></ul>
+        </div></section>
 
 
 </div>
@@ -139,8 +184,7 @@
     <ul class="footer__links">
       <li><a href="collection.html">All tees</a></li><li><a href="collection.html">Shop all</a></li>
   <li><a href="about.html">About</a></li>
-      <li><a href="search.html">Search</a></li></ul>
-    <p class="footer__copy">&copy; 2026 No Boss Club. Made to order.</p>
+      <li><a href="search.html">Search</a></li></ul><p class="footer__copy">&copy; 2026 No Boss Club. Made to order.</p>
   </div>
 </footer>
 
